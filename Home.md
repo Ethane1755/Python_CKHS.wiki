@@ -1,12 +1,12 @@
 # Welcome to the Python_CKHS wiki!  
 ## 歡迎來到Python_CKHS 的維基頁面
 [Introduction 介紹](#introduction)  
-[Week Plans 分周計畫](#week-plan)  
+[Weekly Plans 分周計畫](#week-plan)  
 [Links 連結](#Links)  
 ---
 
-## introduction
-### 介紹
+# introduction
+## 介紹
 This is where two CKHS students put their self-learned code online.  
 這裡是兩位建中學生儲存自主學習程式碼的線上資料庫。
 
@@ -19,7 +19,8 @@ Topic: To find out the pattern resemblance of traffic accidents and weather cond
 主題: 利用電腦分析軟體探討103至110年八月台灣交通事故與天氣狀況之關聯性。  
 Practical goal: To find the resemblance of the data acquired by cross-examining using Python, and using the Folium plugin to create a distribution map.  
 實際目標: 將查詢到的交通事件資料與天氣資料進行比對，找出其中之正向、反向關聯性。並在學期末利用Python folium函式庫製作出資料視覺化地圖。  
-Week plans:  
+# Weekly plans:
+## 分周計畫:    
 | week | plan | 
 | --- | --- | 
 | 2021/9/22 | Acquire data from the Central Weather Bureau, weather.com, and the government data open platform | 
@@ -29,9 +30,7 @@ Week plans:
 | 2021/10/27 |  Use the libraries mentioned above to analyze, visualize the data(2) | 
 | 2021/11/4 | Make a poster and output the produced maps and charts | 
 
-
-
-分周計畫: 
+ 
 | 周次 | 計畫 | 
 | --- | --- | 
 | 第四周(2021/9/22) | 查詢資料(中央氣象局、weather.com、政府資料開放平台) | 
@@ -41,7 +40,7 @@ Week plans:
 | 第九周(2021/10/27) | 利用上述函式庫進行分析、製圖、製表(2) | 
 | 第十周(2021/11/4) | 將製作出的地圖及圖表製作成海報並輸出 | 
 ***
-## Links:   
-### 連結:  
+# Links:   
+## 連結:  
 [建國中學校網](https://www2.ck.tp.edu.tw/)
 
