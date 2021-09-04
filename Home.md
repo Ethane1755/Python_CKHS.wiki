@@ -4,16 +4,14 @@
 
 ## introduction
 ### 介紹
----
 This is where two CKHS students put their self-learned code online.  
 這裡是兩位建中學生儲存自主學習程式碼的線上資料庫。
 
 All comments and criticism are the most welcomed.  
 我們歡迎您的批評與指教。
-
+---
 ## Our goal  
 ### 我們的目標
-***
 Topic: To find out the pattern resemblance of traffic accidents and weather conditions in Taiwan from 2013 to August, 2021.  
 主題: 利用電腦分析軟體探討103至110年八月台灣交通事故與天氣狀況之關聯性。  
 Practical goal: To find the resemblance of the data acquired by cross-examining using Python, and using the Folium plugin to create a distribution map.  
@@ -39,9 +37,8 @@ Week plans:
 | 第八周(2021/10/20) | 利用上述函式庫進行分析、製圖、製表(1) | 
 | 第九周(2021/10/27) | 利用上述函式庫進行分析、製圖、製表(2) | 
 | 第十周(2021/11/4) | 將製作出的地圖及圖表製作成海報並輸出 | 
-
+***
 ## Links:   
 ### 連結:  
-***
 [建國中學校網](https://www2.ck.tp.edu.tw/)
 
