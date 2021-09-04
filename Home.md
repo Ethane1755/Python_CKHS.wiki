@@ -1,4 +1,4 @@
-Welcome to the Python_CKHS wiki!
+Welcome to the Python_CKHS wiki!  
 歡迎來到Python_CKHS 的維基頁面
 
 This is where two CKHS students put their self-learned code online.  
