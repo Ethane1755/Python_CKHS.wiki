@@ -7,4 +7,4 @@ This is where two CKHS students put their self-learned code online.
 All comments and criticism are the most welcomed.  
 我們歡迎您的批評與指教。  
 
-(建國中學校網)[https://www2.ck.tp.edu.tw/]
+[建國中學校網](https://www2.ck.tp.edu.tw/)
