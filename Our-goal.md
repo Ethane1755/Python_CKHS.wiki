@@ -1,8 +1,19 @@
 # Our goal  
 我們的目標
 ---
-主題: 利用電腦分析軟體探討雙北市109年度交通事故與天氣狀況關聯性之研究。  
+Topic: To find out the pattern resemblance of traffic accidents and weather conditions in Taiwan from 2013 to August, 2021.  
+主題: 利用電腦分析軟體探討103至110年八月台灣交通事故與天氣狀況之關聯性。  
+Practical goal: To find the resemblance of the data acquired by cross-examining using Python, and using the Folium plugin to create a distribution map.  
 實際目標: 將查詢到的交通事件資料與天氣資料進行比對，找出其中之正向、反向關聯性。並在學期末利用Python folium函式庫製作出資料視覺化地圖。  
+Week plans:  
+| week | plan | 
+| --- | --- | 
+| 2021/9/22 | Acquire data from the Central Weather Bureau, weather.com, and the government data open platform | 
+| 2021/9/29 | Use anaconda and pip to download folium, matplotlib , and numpy for analyzing the data then visualize it. | 
+| 2021/10/6 | Data cleaning and mining./ Importing data into Python | 
+| 2021/10/20 | Use the libraries mentioned above to analyze, visualize the data(1) | 
+| 2021/10/27 |  Use the libraries mentioned above to analyze, visualize the data(2) | 
+| 2021/11/4 | Make a poster and output the produced maps and charts |   
 分周計畫: 
 | 周次 | 計畫 | 
 | --- | --- | 
