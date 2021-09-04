@@ -13,8 +13,8 @@ This is where two CKHS students put their self-learned code online.
 All comments and criticism are the most welcomed.  
 我們歡迎您的批評與指教。
 ***
-## Our goal  
-### 我們的目標
+# Our goals  
+## 我們的目標
 Topic: To find out the pattern resemblance of traffic accidents and weather conditions in Taiwan from 2013 to August, 2021.  
 主題: 利用電腦分析軟體探討103至110年八月台灣交通事故與天氣狀況之關聯性。  
 Practical goal: To find the resemblance of the data acquired by cross-examining using Python, and using the Folium plugin to create a distribution map.  
