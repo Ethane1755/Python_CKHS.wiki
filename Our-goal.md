@@ -13,7 +13,10 @@ Week plans:
 | 2021/10/6 | Data cleaning and mining./ Importing data into Python | 
 | 2021/10/20 | Use the libraries mentioned above to analyze, visualize the data(1) | 
 | 2021/10/27 |  Use the libraries mentioned above to analyze, visualize the data(2) | 
-| 2021/11/4 | Make a poster and output the produced maps and charts |   
+| 2021/11/4 | Make a poster and output the produced maps and charts | 
+
+
+
 分周計畫: 
 | 周次 | 計畫 | 
 | --- | --- | 
