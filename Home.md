@@ -26,8 +26,8 @@ Practical goal: To find the resemblance of the data acquired by cross-examining 
 | 2021/9/22 | Acquire data from the Central Weather Bureau, weather.com, and the government data open platform | 
 | 2021/9/29 | Use anaconda and pip to download folium, matplotlib , and numpy for analyzing the data then visualize it. | 
 | 2021/10/6 | Data cleaning and mining./ Importing data into Python | 
-| 2021/10/20 | Use the libraries mentioned above to analyze, visualize the data(1) | 
-| 2021/10/27 |  Use the libraries mentioned above to analyze, visualize the data(2) | 
+| 2021/10/20 | Use the libraries mentioned above to analyze and visualize the data(1) | 
+| 2021/10/27 |  Use the libraries mentioned above to analyze and visualize the data(2) | 
 | 2021/11/4 | Make a poster and output the produced maps and charts | 
 
  
