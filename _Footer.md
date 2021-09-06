@@ -1,1 +1,1 @@
-<center>Copyright © 2021 Ethane Hsieh/ Willy Chiang</center>
+<center><p>Copyright © 2021 Ethane Hsieh/ Willy Chiang</p></center>
