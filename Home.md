@@ -2,7 +2,7 @@
 ## 歡迎來到Python_CKHS 的維基頁面
 ***
 ## 分頁
-#### [下載 html](https://github.com/Ethane1755/Python_CKHS/wiki/HTML-Download)  
+#### [HTML Download](https://github.com/Ethane1755/Python_CKHS/wiki/HTML-Download)  
 ---
 
 # introduction
